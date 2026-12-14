@@ -1,102 +1,73 @@
 <p align="center">
-  <img src="https://media.licdn.com/dms/image/v2/D4E35AQE6Ared0-u5dw/profile-framedphoto-shrink_800_800/B4EZyC2zTWJ8Ak-/0/1771721930265?e=1773777600&v=beta&t=XLbUDShWOK_HV7_mgW2Sph7vH21JiYMk5gFnuCzVGsI" width="150" alt="Eronaldo Coelho">
+  <img src="https://avatars.githubusercontent.com/u/222975872?v=4" width="150" alt="Eronaldo Coelho" style="border-radius: 50%;" />
 </p>
 
 <h1 align="center">Eronaldo Coelho</h1>
 
 <p align="center">
-Desenvolvedor Full Stack<br>
-Laravel • MySQL • Kotlin • Java • Flutter • APIs • Python • Node.js • Automação • VPS
+  <strong>Full Stack Software Engineer • Systems Architecture • Linux VPS & Automation</strong><br>
+  Laravel • PHP • React • Node.js • MySQL • Android (Kotlin/Java) • Flutter • Python • APIs • Automações • Git • VPS
 </p>
 
 ---
 
-## Sobre mim
-Sou desenvolvedor de sistemas com experiência na criação de aplicações web, apps Android e integração de APIs.  
-Atualmente atuo como **Desenvolvedor Full Stack na Japedido Software LTDA**.
+### Resumo Profissional
 
-Também possuo experiência com **administração de servidores VPS Linux e Windows**, configuração de ambientes, hospedagem de sistemas web, APIs e gerenciamento de infraestrutura.
+Engenheiro e Desenvolvedor Full Stack com atuação prática no ciclo completo de engenharia de software: modelagem de domínio e banco de dados, construção de APIs e interfaces reativas, desenvolvimento mobile, automações orientadas a eventos e administração de servidores VPS em produção.
 
-## Tecnologias
+Durante minha atuação como **Desenvolvedor Full Stack na Japedido Software LTDA**, entreguei aplicações web e mobile de ponta a ponta, integrei serviços externos, implementei bots de WhatsApp e gerenciei ambientes em VPS Linux e Windows. Minha abordagem prioriza clareza arquitetural, confiabilidade operacional, rastreabilidade com Git e automação de processos de negócio.
+
+---
+
+### Competências & Stack Tecnológica
+
 <p align="center">
-<img src="https://skillicons.dev/icons?i=laravel" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=php" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=mysql" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=flutter" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=kotlin" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=java" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=dart" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=linux" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=windows" width="60" />&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=git" width="60" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,react,nodejs,mysql,androidstudio,kotlin,flutter,python,git,linux,windows" />
 </p>
 
-<hr>
-
-## Infraestrutura e Servidores
-Experiência com configuração e gerenciamento de servidores VPS para hospedagem de aplicações e APIs.
-
-- Servidores **Linux (Ubuntu / Debian)**  
-- Servidores **Windows Server**  
-- Deploy de aplicações **Laravel**  
-- Configuração de **Nginx e Apache**  
-- Configuração de **MySQL**  
-- Hospedagem de **APIs e sistemas web**  
-- Gerenciamento de **VPS e infraestrutura**  
-- Automação e integração entre sistemas  
+| Camada / Domínio | Tecnologias & Práticas |
+| :--- | :--- |
+| **Back-end & APIs** | **Laravel**, **PHP**, **Node.js**, **Python**, desenho de APIs RESTful, webhooks, integração com gateways de pagamento (Pix) e fluxos de autenticação OAuth |
+| **Front-end** | **React**, JavaScript (ES6+), interfaces orientadas a fluxo operacional, consumo de APIs e responsividade |
+| **Mobile** | **Android (Kotlin / Java)** e **Flutter (Dart)** para aplicações nativas e multiplataforma |
+| **Banco de Dados** | **MySQL**, MariaDB, PostgreSQL e Redis — modelagem relacional, integridade transacional e organização de dados |
+| **Automações & Mensageria** | Bots de atendimento no WhatsApp, notificações automáticas de mudança de status de pedidos e orquestração de serviços em **Node.js** |
+| **Infraestrutura & DevOps** | **Git**, administração de **VPS Linux (Ubuntu / Debian)** e **Windows Server**, Nginx, Apache, Docker e configuração de DNS / e-mail próprio |
 
 ---
 
-## Projetos
+### Arquitetura & Projetos em Destaque
 
-### ValeIA
-Sistema de gestão de vales corporativos com análise inteligente de comprovantes utilizando IA.  
-**Tecnologias:** Laravel, MySQL, APIs, Inteligência Artificial  
-🌐 [Ver Projeto](https://valeia.com.br)
+#### [CoelhoPDV](https://github.com/eronaldo-coelho/CoelhoPDV) — Plataforma de Gestão Comercial, PDV e Delivery
+Plataforma desenvolvida com **Laravel** no back-end, **React** no front-end e serviços de automação em **Node.js**, estruturada para cobrir a operação comercial do caixa ao atendimento pós-venda.
 
----
-
-### CoelhoVPS
-Plataforma de hospedagem de sites e gerenciamento de infraestrutura web.  
-**Tecnologias:** Laravel, MySQL, APIs, Linux  
-🌐 [Ver Projeto](https://coelhovps.com.br)
+- **Módulos Operacionais:** PDV, Delivery, KDS (Monitor de Cozinha), CRM, gestão de mesas e comandas, cardápio digital e emissão de notas fiscais.
+- **Gestão de Estoque & Catálogo:** Controle de produtos, complementos e categorias integrado ao fluxo de pedidos.
+- **Impressão & Atendimento:** Impressão automática de recibos em impressoras térmicas, notificação automática pelo WhatsApp a cada mudança de status do pedido para o cliente e bot de atendimento no WhatsApp individualizado por loja.
+- **Stack:** `Laravel` `PHP` `React` `Node.js` `MySQL` `APIs` `WhatsApp Automation`
+- **Código-fonte:** [github.com/eronaldo-coelho/CoelhoPDV](https://github.com/eronaldo-coelho/CoelhoPDV)
 
 ---
 
-### UmForm
-Plataforma web para criação e gerenciamento de formulários online.  
-**Tecnologias:** Laravel, MySQL, APIs  
-🌐 [Ver Projeto](https://umform.com.br)
+#### [CoelhoVPS](https://coelhovps.com.br) — Plataforma de Gestão de Infraestrutura e Hospedagem
+Sistema web voltado para automação, provisionamento e administração de ambientes VPS e aplicações.
+
+- **Stack:** `Laravel` `PHP` `MySQL` `Linux` `APIs`
 
 ---
 
-### RastroAtivo
-App mobile open-source para monitoramento de caminhadas, registro de rotas, passos e distâncias com histórico completo e análises de IA.  
-**Tecnologias:** Flutter, GPS, Sensores do dispositivo, APIs, Inteligência Artificial  
-🌐 [GitHub](https://github.com/eronaldo-coelho/RastroAtivo)
+### Experiência Profissional
+
+**Desenvolvedor Full Stack — Japedido Software LTDA**
+- Arquitetura e manutenção de sistemas web com **Laravel**, **PHP** e **MySQL**.
+- Desenvolvimento de aplicativos **Android** e soluções mobile integradas a serviços backend.
+- Implementação de bots de WhatsApp e automações em **Node.js** e **Python** para agilizar rotinas operacionais.
+- Integração de APIs externas, meios de pagamento e emissões fiscais.
+- Provisionamento, configuração, deploy e manutenção de servidores **VPS** com controle de versão via **Git**.
 
 ---
 
-### Boleo
-App open-source para assistir futebol, filmes, séries, canais infantis e reality shows ao vivo, de graça.  
-**Tecnologias:** Dart, Flutter  
-🌐 [GitHub](https://github.com/eronaldo-coelho/Boleo) | 📥 [Baixar APK](https://drive.google.com/)
+### Contato
 
----
-
-## Experiência
-**Desenvolvedor Full Stack — Japedido Software LTDA**  
-
-Mais de 1 ano desenvolvendo:  
-- Sistemas web completos  
-- Apps Android  
-- Bots de WhatsApp  
-- Integrações de APIs externas  
-- Automação de processos empresariais  
-- Deploy e hospedagem em servidores VPS  
-
----
-
-## Contato
-- 📧 Email: eronaldo@coelhovps.com.br  
-- 🔗 LinkedIn: [Eronaldo Coelho](https://www.linkedin.com/in/eronaldo-coelho-184346394/)
+- **E-mail:** eronaldocoelho58@gmail.com
+- **GitHub:** [github.com/eronaldo-coelho](https://github.com/eronaldo-coelho)
